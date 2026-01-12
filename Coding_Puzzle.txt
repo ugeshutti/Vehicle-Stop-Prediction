@@ -1,0 +1,8 @@
+﻿
+Problem: 
+Here is a link to the Youtube video (https://www.youtube.com/watch?v=8aFkNRrj8n8) from a Dash Cam. 
+This is the typical driving scenario within Las Vegas. Our objective is to predict when the ego vehicle has stopped based on the visual input. 
+Please write an algorithm in C++  which prints “STOP” at the top right corner of the image when the ego vehicle comes to a stop. 
+For eg:  between time 0:58—1:20, the ego vehicle has stopped and all these frames within the video needs to be marked as “STOP” at the top right corner of the image. 
+You are free to use any code available on the internet, and use any approach of your choice. 
+Please revert back with a functioning C++ code which achieves this objective within 48 hours. 
